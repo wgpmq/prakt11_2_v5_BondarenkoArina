@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wgpmq\\Desktop\\algoritnmi\\pract11_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE0288-DA0F-454B-A7FD-51E58BD26A37}|pract11_2\\pract11_2.csproj|c:\\users\\wgpmq\\desktop\\algoritnmi\\pract11_2\\pract11_2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCEE0288-DA0F-454B-A7FD-51E58BD26A37}|pract11_2\\pract11_2.csproj|solutionrelative:pract11_2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE0288-DA0F-454B-A7FD-51E58BD26A37}|pract11_2\\pract11_2.csproj|c:\\users\\wgpmq\\desktop\\algoritnmi\\pract11_2\\pract11_2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE0288-DA0F-454B-A7FD-51E58BD26A37}|pract11_2\\pract11_2.csproj|solutionrelative:pract11_2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE0288-DA0F-454B-A7FD-51E58BD26A37}|pract11_2\\pract11_2.csproj|c:\\users\\wgpmq\\desktop\\algoritnmi\\pract11_2\\pract11_2\\complexnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE0288-DA0F-454B-A7FD-51E58BD26A37}|pract11_2\\pract11_2.csproj|solutionrelative:pract11_2\\complexnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE0288-DA0F-454B-A7FD-51E58BD26A37}|pract11_2\\pract11_2.csproj|c:\\users\\wgpmq\\desktop\\algoritnmi\\pract11_2\\pract11_2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE0288-DA0F-454B-A7FD-51E58BD26A37}|pract11_2\\pract11_2.csproj|solutionrelative:pract11_2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\wgpmq\\Desktop\\algoritnmi\\pract11_2\\pract11_2\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "pract11_2\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\wgpmq\\Desktop\\algoritnmi\\pract11_2\\pract11_2\\Form1.Designer.cs",
+              "RelativeToolTip": "pract11_2\\Form1.Designer.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAnwDIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:56:16.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ComplexNumber.cs",
+              "DocumentMoniker": "C:\\Users\\wgpmq\\Desktop\\algoritnmi\\pract11_2\\pract11_2\\ComplexNumber.cs",
+              "RelativeDocumentMoniker": "pract11_2\\ComplexNumber.cs",
+              "ToolTip": "C:\\Users\\wgpmq\\Desktop\\algoritnmi\\pract11_2\\pract11_2\\ComplexNumber.cs",
+              "RelativeToolTip": "pract11_2\\ComplexNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:53:05.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\wgpmq\\Desktop\\algoritnmi\\pract11_2\\pract11_2\\Form1.cs",
+              "RelativeDocumentMoniker": "pract11_2\\Form1.cs",
+              "ToolTip": "C:\\Users\\wgpmq\\Desktop\\algoritnmi\\pract11_2\\pract11_2\\Form1.cs",
+              "RelativeToolTip": "pract11_2\\Form1.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwC8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:48:41.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\wgpmq\\Desktop\\algoritnmi\\pract11_2\\pract11_2\\Form1.cs",
+              "RelativeDocumentMoniker": "pract11_2\\Form1.cs",
+              "ToolTip": "C:\\Users\\wgpmq\\Desktop\\algoritnmi\\pract11_2\\pract11_2\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "pract11_2\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:44:18.757Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
